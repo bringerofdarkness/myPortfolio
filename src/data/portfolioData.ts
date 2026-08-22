@@ -67,7 +67,7 @@ export const projectsData: Project[] = [
       "Containerized the multi-service stack (FastAPI, Celery, Redis, Qdrant, Postgres) using Docker for horizontal scaling."
     ],
     tech: ["FastAPI", "LangGraph", "Celery", "Redis", "PostgreSQL", "Qdrant", "Docker", "Pytest", "PyMuPDF"],
-    githubUrl: "https://github.com/bringerofdarkness/",
+    githubUrl: "https://github.com/bringerofdarkness/adaptive-document-prep-Cloudly",
     category: "rag",
     caseStudy: {
       problem: "Standard RAG systems struggle with dense document tables and fail to adapt search queries and prompts based on user interaction history, leading to generic or inaccurate LLM responses.",
@@ -87,7 +87,7 @@ export const projectsData: Project[] = [
       "Implemented evaluation and validation logic to ensure response quality and reliability."
     ],
     tech: ["Python", "LangChain", "Chroma DB", "BM25", "Sentence Transformers", "Docker"],
-    githubUrl: "https://github.com/bringerofdarkness/",
+    githubUrl: "https://github.com/bringerofdarkness/bd-legal-ai",
     category: "rag",
     caseStudy: {
       problem: "Legal document queries require high precision and zero tolerance for hallucinations. Standard vector search often misses exact legal act names or clauses.",
@@ -107,7 +107,7 @@ export const projectsData: Project[] = [
       "Engineered 15+ secured FastAPI endpoints with JWT authentication for dynamic document status tracking."
     ],
     tech: ["FastAPI", "LangGraph", "LangChain", "PostgreSQL", "Celery", "Redis", "Qdrant", "JWT", "Docker"],
-    githubUrl: "https://github.com/bringerofdarkness/",
+    githubUrl: "https://github.com/bringerofdarkness/Autonomous-Data-Governance-System",
     category: "ongoing",
     caseStudy: {
       problem: "Organizations need to review sensitive documents for PII (Personally Identifiable Information) and security flags before indexing them into public vector databases.",
@@ -147,7 +147,7 @@ export const projectsData: Project[] = [
       "Built core transactional business logic including order management, stock validation, and advanced product filtering."
     ],
     tech: ["FastAPI", "PostgreSQL", "SQLAlchemy", "JWT", "OAuth2", "Alembic", "Python"],
-    githubUrl: "https://github.com/bringerofdarkness/",
+    githubUrl: "https://github.com/bringerofdarkness/klyo-backend",
     category: "backend",
     caseStudy: {
       problem: "A scalable online store requires a high-performance backend that handles database transactions (like stock adjustments) concurrently without data inconsistency.",
