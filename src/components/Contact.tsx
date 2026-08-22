@@ -39,7 +39,7 @@ export default function Contact() {
             Let's build something useful.
           </h2>
           <p className="text-sm text-slate-400 leading-relaxed">
-            I am currently open to opportunities as an AI Engineer Trainee, junior backend, or junior software engineer role. Let's connect!
+            I am currently open to opportunities in AI Engineering, Software Engineering, and related backend roles. Let's connect!
           </p>
           <div className="w-12 h-1 bg-indigo-500 rounded mx-auto mt-6" />
         </div>

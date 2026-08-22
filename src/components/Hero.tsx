@@ -179,7 +179,7 @@ export default function Hero() {
         {/* Subtle Pill Tag */}
         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-indigo-400 text-xs font-semibold tracking-wider uppercase mb-8 animate-fade-in">
           <Brain className="w-4 h-4 animate-pulse text-indigo-400" />
-          Active Trainee Candidate
+          AI & Software Engineer
         </div>
 
         {/* Name */}

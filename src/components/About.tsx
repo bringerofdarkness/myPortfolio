@@ -57,10 +57,10 @@ export default function About() {
               image classification, diving into deep learning architecture and ensemble methods.
             </p>
             <p>
-              I am currently seeking an <strong className="text-slate-200">AI Engineer Trainee</strong> or
-              junior backend role. I want to work under experienced developers, contribute to production-grade 
-              services, and scale robust workflows. I value code readability, automated testing, and honest 
-              engineering.
+              I am currently seeking an <strong className="text-slate-200">AI Engineer</strong> or
+              software engineer role. I want to contribute to production-grade services, scale robust
+              workflows, and continue growing alongside experienced teams. I value code readability,
+              automated testing, and honest engineering.
             </p>
           </div>
 
